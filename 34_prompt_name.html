@@ -1,0 +1,20 @@
+<!-- 34. Create a webpage to show a prompt asking for user's name. -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Prompt for Name</title>
+</head>
+<body>
+<h1>Prompt Example</h1>
+<button onclick="askName()">Click to enter your name</button>
+<p id="greeting"></p>
+<script>
+function askName() {
+    let name = prompt("What is your name?");
+    if (name) {
+        document.getElementById("greeting").innerText = "Hello, " + name + "!";
+    }
+}
+</script>
+</body>
+</html>

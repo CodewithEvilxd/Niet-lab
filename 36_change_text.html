@@ -1,0 +1,17 @@
+<!-- 36. Create an HTML button. When clicked, a JavaScript function should change the text content of a <p> element from "Hello" to "Goodbye!". -->
+<!DOCTYPE html>
+<html>
+<head>
+<title>Change Text</title>
+</head>
+<body>
+<h1>Change Text Example</h1>
+<p id="message">Hello</p>
+<button onclick="changeText()">Change Text</button>
+<script>
+function changeText() {
+    document.getElementById("message").innerText = "Goodbye!";
+}
+</script>
+</body>
+</html>
